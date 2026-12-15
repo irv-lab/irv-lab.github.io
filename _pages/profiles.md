@@ -21,7 +21,7 @@ profiles:
     image: under_minseokim.jpg
     category: Undergraduate
     info: 
-    email: minseo11@gachon.ac.kr
+    email: minseokim.research@gmail.com
   - name: Eonji Lim
     image: under_eonjilim.png
     category: Undergraduate

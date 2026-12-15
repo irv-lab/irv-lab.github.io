@@ -7,6 +7,12 @@ nav: true
 nav_order: 6
 ---
 
+##### **2025 Spring**
+- Algorithm
+- Computer Architecture
+
+---
+
 ##### **2025 Autumn**
 - Machine Learning
 
@@ -16,5 +22,10 @@ nav_order: 6
 - Algorithm
 - Computer Architecture
 - Reinforcement Learning
+
+---
+
+##### **2026 Autumn**
+- Machine Learning
 
 ---
